@@ -1,0 +1,1 @@
+# lightshot-to-text-addon
